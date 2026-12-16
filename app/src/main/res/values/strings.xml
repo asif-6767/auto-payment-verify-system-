@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Asif Payment Reader</string>
+    <string name="app_subtitle">ASIF\'S METHOD • Payment Sync Terminal</string>
+    <string name="notification_channel_monitor_name">Payment Monitor Status</string>
+    <string name="notification_channel_monitor_desc">Displays persistent status while incoming payment confirmation monitoring is active.</string>
+    <string name="notification_channel_sync_name">Payment Sync Alerts</string>
+    <string name="notification_channel_sync_desc">Notifications for incoming payment captures and sync status.</string>
+    <string name="notification_monitor_title">Asif Payment Reader Active</string>
+    <string name="notification_monitor_body">Monitoring supported incoming payment confirmations for ASIF\'S METHOD.</string>
+    <string name="action_pause_monitoring">Pause</string>
+</resources>

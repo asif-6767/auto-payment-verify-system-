@@ -1,0 +1,6 @@
+{
+  "name": "Asif Payment Reader",
+  "description": "Offline-capable incoming payment SMS reader, local Room ledger, and deferred API sync client for Asif's Method.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
